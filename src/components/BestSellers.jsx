@@ -1,44 +1,43 @@
 import React from 'react'
-import dealOne from '../assets/dealOne.png'
-import dealTwo from '../assets/dealTwo.png'
-import dealThree from '../assets/dealThree.png'
-import dealFour from '../assets/dealFour.png'
 import priceTag from '../assets/priceTag.png'
+import bestseller1 from '../assets/bestseller1.png'
+import bestseller2 from '../assets/bestseller2.png'
+import bestseller3 from '../assets/bestseller3.png'
+import bestseller4 from '../assets/bestseller4.png'
+import bestseller5 from '../assets/bestseller5.png'
 
 const BestSellers = () => {
 
     const deals = [
         {
             id: 1,
-            image: dealOne,
-            title: 'Crispy Duo Box',
-            desc: 'Turn up the fun with 5 pcs Hot & Crispy Chicken + 1 Large fries + 2...',
-            price: '1350',
-
+            image: bestseller1,
+            title: 'Krunch Burger',
+            price: '310',
         },
         {
             id: 2,
-            image: dealTwo,
-            title: 'Xtreme Duo Box',
-            desc: 'The irresistible combo of 2 Signature Zingers + 2 pcs Hot &...',
-            price: '1560',
-
+            image: bestseller2,
+            title: 'Krunch Combo',
+            price: '590',
         },
         {
             id: 3,
-            image: dealThree,
-            title: 'Value Bucket',
-            desc: 'Enjoy 9 pcs of our Signature Crispy Fried Chicken, hand-breaded in-...',
-            price: '2050',
-
+            image: bestseller3,
+            title: 'Chicken & Chips',
+            price: '620',
         },
         {
-            id: 1,
-            image: dealFour,
-            title: 'Family Festival 3',
-            desc: 'An ultimate meal for the fam. It includes 4 Zinger burgers + 4...',
-            price: '2590',
-
+            id: 4,
+            image: bestseller4,
+            title: 'Hot Wings Bucket',
+            price: '670',
+        },
+        {
+            id: 5,
+            image: bestseller5,
+            title: 'Mighty Zinger',
+            price: '770',
         },
     ]
     return (
@@ -59,11 +58,10 @@ const BestSellers = () => {
                             <div className='text-white relative'>
                                 <h1 className='font-bold mx-3 mt-2 text-xl'>{item.title}</h1>
                                <div>
-                                 <img src={priceTag} alt="" className='w-[230px] h-[80px] ml-37 relative'/>
-                                 <p className='absolute top-14 left-62 font-semibold'>Rs<span className='font-bold text-xl'>{item.price}</span></p>
+                       
+                                 <p className='absolute top-14 left-[75%] font-semibold'>Rs<span className='font-bold text-xl'>{item.price}</span></p>
                                </div>
-
-                                <img src={item.image} alt="" className='w-60 m-auto' />
+                                <img src={item.image} alt="" className='w-[100%] m-auto' />
                             </div>
                         </div>
                     ))

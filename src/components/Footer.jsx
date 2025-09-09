@@ -8,7 +8,7 @@ const Footer = () => {
   return (
     <footer className="bg-neutral-900 text-white w-full py-10">
       <div className="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8 px-6">
-        
+
         {/* Column 1 */}
         <div>
           <ul className="space-y-2 text-base sm:text-lg">
@@ -37,13 +37,13 @@ const Footer = () => {
         <div className="flex flex-col items-start sm:items-center">
           <div className="flex gap-4">
             <div className="w-10 h-10 bg-white rounded-full flex justify-center items-center">
-              <FaYoutube className="text-red-700 text-2xl" />
+              <a href="https://www.youtube.com/channel/UCg4hfdWApV0Uea6aFW7PZUg">  <FaYoutube className="text-red-700 text-2xl" /></a>
             </div>
             <div className="w-10 h-10 bg-white rounded-full flex justify-center items-center">
-              <FaInstagram className="text-black text-2xl" />
+              <a href="https://www.instagram.com/kfcpakistanofficial/?hl=en"><FaInstagram className="text-black text-2xl" /></a>
             </div>
             <div className="w-10 h-10 bg-white rounded-full flex justify-center items-center">
-              <FaFacebookF className="text-blue-800 text-2xl" />
+              <a href="https://web.facebook.com/KFCPakistan/?_rdc=1&_rdr#"><FaFacebookF className="text-blue-800 text-2xl" /></a>
             </div>
           </div>
           <ul className="mt-6 text-base sm:text-lg">
