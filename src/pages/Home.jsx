@@ -1,5 +1,5 @@
 import Popup from "../components/Popup"
-import Navbar from "../components/Navbar"
+// import Navbar from "../components/Navbar"
 // import Slid from "./components/Slid"
 // import MenuSlider from "./components/MenuSlider"
 import TopDeals from "../components/TopDeals"
@@ -14,7 +14,7 @@ const Home = () => {
     <div>
       {/*<Slid />
    <MenuSlider /> */}
-      <Navbar />
+      {/* <Navbar /> */}
       <Popup />
       <BestSellers />
       <TopDeals />
